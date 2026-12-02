@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Adriana Solís Orta | Research Portfolio</title>
+<meta name="description" content="Research portfolio of Adriana Solís Orta: biomaterials, bioprinting, tissue engineering, and disease models.">
+<style>body{margin:0;background:#070a18;color:#f3f1fb;font-family:system-ui,sans-serif}#loading{padding:15vh 8vw;text-align:center}#loading a{color:#c9a4f8}.extra-project{padding:28px;border:1px solid #252b47;border-radius:16px;background:#0d1226}.extra-project h3{margin:0 0 12px}.extra-project p{margin:0 0 12px}</style>
+</head>
+<body><div id="loading">Loading the English research portfolio… <a href="../">Spanish portfolio</a></div>
+<script>
+(async function(){
+const response=await fetch('../index.html',{cache:'no-cache'});
+if(!response.ok)throw Error('Original portfolio could not be loaded');
+const source=new DOMParser().parseFromString(await response.text(),'text/html');
+document.head.insertAdjacentHTML('beforeend',source.head.querySelector('style').outerHTML);
+document.body.innerHTML=source.body.innerHTML;
+document.documentElement.lang='en';
+const translations = new Map(Object.entries({
+'Secciones':'Sections','Historia':'Story','Trayectoria':'Experience','Fortalezas':'Strengths','Proyectos':'Projects','Contacto':'Contact',
+'Biomateriales':'Biomaterials','Bioimpresión':'Bioprinting','Ingeniería de tejidos':'Tissue Engineering',
+'Portafolio profesional':'Research Portfolio',
+'Ingeniería en Nanotecnología':'Nanotechnology Engineering',
+'Mi historia':'My Story',
+'Soy estudiante de Ingeniería en Nanotecnología en el Tecnológico de Monterrey.':'I study Nanotechnology Engineering at Tecnológico de Monterrey, with a focus on biomaterials, biofabrication, and disease modeling.',
+'Empecé queriendo entender lo':'I began wanting to understand the',
+'extraordinariamente pequeño.':'extraordinarily small.',
+'Terminé descubriendo que podía utilizar':'Then I discovered I could use',
+'la ingeniería':'engineering',
+'para estudiar algo mucho más complejo:':'to study something far more complex:',
+'la vida.':'life.',
+'Nanotecnología':'Nanotechnology',
+'Fascinación por comprender y modificar la materia a escalas nanométricas.':'A fascination with understanding and engineering matter at the nanoscale.',
+'Mi descubrimiento':'My Discovery',
+'Biomateriales':'Biomaterials',
+'Encontré una manera de conectar los materiales con la biología y las aplicaciones biomédicas.':'I found a way to connect materials science with biology and biomedical applications.',
+'De la escala nanométrica a modelar enfermedad':'From the Nanoscale to Disease Modeling',
+'Cada etapa de esta línea del tiempo es un paso que me acercó a lo que quiero hacer: construir modelos de enfermedad más fieles y contribuir a mejores tratamientos.':'Each step brought me closer to my goal: building more faithful disease models to investigate biological mechanisms and improve treatments.',
+'Inicio':'Beginning','Empiezo Ingeniería en Nanotecnología':'Beginning My Nanotechnology Engineering Degree',
+'Me interesa la escala nanométrica y cómo cambia las propiedades de un material. Desde aquí voy construyendo mi base en síntesis, caracterización y fabricación de nano y microestructuras.':'I became interested in how material properties change at the nanoscale, building a foundation in synthesis, characterization, and fabrication of nano- and microstructures.',
+'Fuera del laboratorio, doy asesorías de matemáticas, física y química a estudiantes de preparatoria (SoyTutor, 2022–2023) y dirijo un taller de química para niñas y niños (2023–2024).':'Outside the laboratory, I tutored high-school students in mathematics, physics, and chemistry through SoyTutor (2022–2023) and led chemistry workshops for children (2023–2024).',
+'Abr–Dic':'Apr–Dec',
+'Liposoma de fucoxantina de sargazo':'Sargassum-Derived Fucoxanthin Liposomes',
+'Desarrollé un conservador de alimentos a partir de fucoxantina de sargazo, un residuo muy abundante en las costas de México. Encapsulé el compuesto en liposomas para mejorar su estabilidad y biodisponibilidad.':'I developed a food-preservation concept using fucoxanthin extracted from sargassum, an abundant coastal biomass in Mexico. Liposomal encapsulation was used to improve its stability and bioavailability.',
+'Recolecté el sargazo, extraje y separé la fucoxantina, y formulé el liposoma.':'Collected sargassum, extracted and isolated fucoxanthin, and prepared liposomal formulations.',
+'Caractericé el extracto por grupos funcionales y el liposoma por DLS y potencial zeta.':'Characterized the extract and analyzed liposome size, dispersity, and zeta potential using DLS.',
+'Lideré al equipo de estudiantes y validé el complejo en alimento.':'Led the student team and evaluated the formulation in a food application.',
+'tamaño (DLS)':'size (DLS)',
+'Ene 2025 – Ene 2026':'Jan 2025 – Jan 2026',
+'Visiting Research Fellow · Brigham and Women\'s Hospital · Dr. Yu Shrike Zhang':'Visiting Research Intern · Brigham and Women\'s Hospital · Dr. Yu Shrike Zhang',
+'Aquí me enamoré de trabajar con células primarias para modelar enfermedad. Pasé un año completo en el laboratorio de Dr. Zhang, entre bioimpresión, cultivo celular e imagen.':'During a year in Dr. Yu Shrike Zhang\'s laboratory, I worked at the interface of primary-cell culture, bioprinting, microfluidics, and fluorescence imaging. This experience shaped my interest in engineering human disease models.',
+'CADASIL · modelo microvascular':'CADASIL · Cerebral Microvascular Model',
+'Mount Sinai · adhesión inmune':'Mount Sinai · Immune-Cell Adhesion',
+'ARPA · conducto tubular renal':'ARPA · Renal Tubular Conduits',
+'Montaje de bioimpresión y tubo al microscopio.':'Bioprinting setup and tubular construct under the microscope.',
+'Células teñidas en el tubo, día 2.':'Stained cells in the tubular construct, day 2.',
+'Ago 2025 – Feb 2026':'2025–2026',
+'Undergraduate Researcher · spin-out del Zhang Lab · Carlos Ezio Garciamendez-Mijares, CEO':'Undergraduate Researcher · Zhang Lab spinout · Carlos Ezio García Mendes, CEO',
+'Ataqué la barrera de escalabilidad de la criobioimpresión, la variabilidad por congelación y descongelación, con biotintas de GelMA 5% (p/v) y agentes crioprotectores (DMSO, lactosa, melezitosa, rafinosa, sacarosa, glicerol y etilenglicol).':'Investigated the reproducibility of cryobioprinting using 5% (w/v) GelMA bioinks with cryoprotective agents including DMSO, lactose, melezitose, raffinose, glycerol, and ethylene glycol.',
+'Medí el desempeño con viabilidad post-descongelación (Live/Dead), PrestoBlue y cuantificación de albúmina.':'Assessed post-thaw performance using Live/Dead imaging, PrestoBlue, and albumin assays.',
+'Lideré el cultivo celular y entrené al equipo en los protocolos.':'Led cell-culture workflows and trained team members in bioink preparation, printing, and laboratory protocols.',
+'Mi trabajo contribuyó al grant de':'Prepared more than 300 bioinks, developed standard operating procedures, and helped improve the cryoprinting workflow.',
+'andamios al día':'scaffolds per day','andamios por semana':'scaffolds per week',
+'Live/Dead de células MCF7 con 10% DMSO, día 3.':'Live/Dead imaging of MCF-7 cells with 10% DMSO, day 3.',
+'Ene – Sep':'Jan–Sep',
+'Resinas recicladas y un sensor de glucosa':'Recyclable Resins and an Enzyme-Free Glucose Sensor',
+'Laboratorio Alvarez-Trujillo':'Alvarez–Trujillo Laboratory',
+'Tecnológico de Monterrey · Dra. Grissel Trujillo-de Santiago y Dr. Mario Moisés Álvarez':'Tecnológico de Monterrey · Dr. Grissel Trujillo-de Santiago and Dr. Mario Moisés Álvarez',
+'Contribuyo a una plataforma de bioimpresión caótica con mezcladores estáticos Kenics para producir fibras con microarquitectura multicapa controlada, y apoyo un modelo de tejido tumoral de tri-cultivo (esferoides MDA-MB-231, macrófagos RAW 264.7 y fibroblastos dérmicos humanos), incluido un chip perfundido.':'I contribute to a chaotic-bioprinting platform using Kenics static mixers to fabricate multilayer microarchitectures, and to a 3D tumor model incorporating MDA-MB-231 spheroids, RAW 264.7 macrophages, and human dermal fibroblasts under static and perfused conditions.',
+'Ejecuto el flujo completo: cultivo celular, preparación de biotinta, impresión, imagen Live/Dead y campo claro, fijación, extracción de RNA y PCR, para estudios de respuesta a doxorrubicina en condiciones estáticas y perfundidas.':'My work includes cell culture, bioink formulation, bioprinting, brightfield and Live/Dead imaging, sample preparation, and characterization of responses to doxorubicin.',
+'Hoy':'Current','Jul 2026 – presente':'Jul 2026 – present',
+'Dic 2026':'Dec 2026','Siguiente':'Next','Graduación y doctorado':'Graduation and Doctoral Research',
+'Me gradúo en diciembre de 2026. Quiero hacer un doctorado en la intersección de biomateriales, ingeniería de tejidos y medicina regenerativa, para contribuir a modelos de enfermedad y tratamientos.':'I graduate in December 2026 and aim to pursue a PhD at the intersection of biomaterials, tissue engineering, and regenerative medicine, developing models that reveal disease mechanisms and inform treatments.',
+'Fortalezas VIA':'VIA Character Strengths','Lo que me mueve':'What Drives Me',
+'Perseverancia':'Perseverance','Cuando la siembra en los tubos bioimpresos no funcionaba, optimicé el protocolo: los dejé toda la noche con medio para que absorbieran nutrientes.':'When cell seeding in bioprinted conduits was inconsistent, I refined the protocol through overnight preconditioning and a second seeding.',
+'Amor por el aprendizaje':'Love of Learning','Hice un año de intercambio en EE.UU. y en cada laboratorio donde he trabajado aprendí técnicas nuevas, de bioimpresión a imagen por fluorescencia.':'A year of research in the United States allowed me to learn new techniques, from bioprinting to fluorescence microscopy.',
+'Curiosidad':'Curiosity','Me interesa ver cómo se comportan las PBMC bajo flujo, y optimicé un ensayo de adhesión para estudiarlo.':'I am curious about immune-cell interactions with vascular endothelium and how flow changes their behavior.',
+'Liderazgo':'Leadership','Presidí SAINA, la asociación de estudiantes de Nanotecnología, y lideré equipos como el de Macanazos.':'I served as president of SAINA, leading more than 50 students in organizing 37 academic, outreach, and networking initiatives.',
+'Trabajo en equipo':'Teamwork','En CRIOCORE llevé el cultivo celular y entrené al equipo para producir cientos de andamios cada semana.':'At CRIOCORE, I coordinated cell-culture activities and trained colleagues across research workflows.',
+'Autorregulación':'Self-Regulation','Organizo mi tiempo en bloques para sostener laboratorio, clases y liderazgo a la vez.':'I manage research, coursework, and leadership responsibilities with structured time management.',
+'Esperanza':'Hope','Creo que los modelos de enfermedad bien hechos pueden llevar a mejores tratamientos, y trabajo hacia eso.':'I believe carefully engineered disease models can lead to better therapies.',
+'Gratitud':'Gratitude','Agradezco a las personas, compañeros y maestros que me han ayudado a seguir aprendiendo, empezando por mi mamá.':'I am grateful to my family, colleagues, and mentors for making this journey possible.',
+'Más proyectos':'Additional Projects','Proyectos de curso y laboratorio':'Coursework and Laboratory Projects',
+'Nanocompósitos Fe₃O₄:TiO₂':'Fe₃O₄:TiO₂ Nanocomposites',
+'Síntesis y caracterización (XRD, SEM, UV-Vis) de nanocompósitos con propiedades fotocatalíticas mejoradas para degradar colorantes en cuerpos de agua.':'Synthesized and characterized Fe₃O₄:TiO₂ nanocomposites using XRD, SEM, and UV–Vis spectroscopy for potential photocatalytic dye degradation.',
+'Microfluidos y biosensores':'Microfluidics and Biosensors',
+'Rediseño de la geometría de microcanales con postes cruciformes para reducir el calentamiento Joule (Dr. Víctor H. Pérez González) y película delgada Al–Au para troponina I (Dr. Michael Morales).':'Redesigned microchannels with cruciform posts to reduce Joule heating (Dr. Víctor H. Pérez González) and explored Al–Au thin films for troponin I sensing (Dr. Michael Morales).',
+'Reflexión':'Reflection','Quiero que mi historia se lea así: empecé fascinada por lo':'I began fascinated by the',
+'nanométrico':'nanoscale','y encontré mi lugar donde los materiales se encuentran con la':'and found my place where materials meet',
+'biología':'biology',
+'Fue en Harvard donde me encantó trabajar con células primarias para modelar enfermedad. Quiero mejorar los modelos que tenemos o hacer una contribución real.':'At Harvard, working with primary cells convinced me that engineering better disease models is where I want to make a meaningful contribution.',
+'Mis fortalezas, la perseverancia, la curiosidad y el liderazgo, son las que me sostienen cuando un protocolo no sale a la primera.':'Perseverance, curiosity, and leadership keep me engaged when an experimental protocol does not work on the first attempt.',
+'Correo':'Email','Teléfono':'Phone','Ubicación':'Location',
+'Monterrey, Nuevo León, México':'Monterrey, Nuevo León, Mexico',
+'Copiar':'Copy','Ciencia | Innovación | Impacto real':'Science | Innovation | Real-World Impact'
+}));
+const walker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);
+const nodes=[];while(walker.nextNode())nodes.push(walker.currentNode);
+for(const node of nodes){const t=node.nodeValue,trim=t.trim();if(translations.has(trim))node.nodeValue=t.replace(trim,translations.get(trim));}
+document.querySelector('.hero .meta').innerHTML='B.S. in Nanotechnology Engineering<br>Tecnológico de Monterrey · Graduation: Dec 2026 · GPA: 94/100';
+const timeline=document.querySelector('.timeline');
+const card=timeline.querySelectorAll('.ev');
+const harvard=card[2];
+harvard.querySelectorAll('.sp')[0].querySelector('p').innerHTML='Contributed to bioprinted cerebral microvascular constructs involving patient-derived and control cells for CADASIL research. Prepared bioinks, printed tubular structures, performed cell-seeding and staining workflows, and assessed endothelial markers including VE-cadherin, ZO-1, F-actin/DAPI, and Live/Dead.';
+harvard.querySelectorAll('.sp')[1].querySelector('p').innerHTML='Helped prepare and coordinate materials for a human PBMC adhesion assay involving endothelial cells. Contributed to experimental optimization and fluorescence imaging of immune–vascular interactions.';
+harvard.querySelectorAll('.sp')[2].querySelector('p').innerHTML='Bioprinted renal tubular conduits using 10% gelatin/2% alginate bioink and coaxial 18G/25G nozzles. Optimized preconditioning and repeated cell seeding to improve CDC/AQP2 cell attachment and luminal coverage.';
+const cryo=card[3]; const cryoLi=cryo.querySelectorAll('ul:not(.stats) li'); if(cryoLi[2])cryoLi[2].innerHTML='Prepared and tested more than <b>300 bioink formulations</b>; drafted SOPs and contributed workflow improvements.'; 
+const iam=card[4];iam.querySelectorAll('p:not(.where)')[0].innerHTML='Worked on recyclable resin formulations, including the conversion of cystamine dihydrochloride to free-base cystamine through basification, liquid–liquid extraction, drying, and solvent removal. Characterization experience includes FT-IR, XRD, DSC, and mechanical testing.';
+iam.querySelectorAll('p:not(.where)')[1].innerHTML='Also explored a Cu–Co–Ni–S/polydopamine-modified carbon-paste electrode for nonenzymatic glucose detection, using electrochemical characterization and calibration.';
+const newSection=document.createElement('section');newSection.id='recent-research';newSection.innerHTML='<div class="label lav">New Work & Leadership</div><h2 style="margin-top:14px">Additional Research Contributions</h2><div class="mp"><article class="extra-project"><h3>GelMA–Elastin Vascular Constructs</h3><p>Fabricated double-layer vascular tubes using GelMA–elastin, alginate, PEO, and LAP bioinks, with endothelial and smooth-muscle cells (HUVEC/HUASMC).</p></article><article class="extra-project"><h3>Temporary Anti-Corrosion Coatings · Metalsa</h3><p>Developed shellac-based coatings incorporating coffee-derived carbon quantum dots for AHSS CP 780 steel, investigating corrosion protection and removal during alkaline degreasing. Evaluated coatings using electrochemical methods and outdoor exposure.</p></article><article class="extra-project"><h3>SAINA · Student Association President</h3><p>Led a team of more than 50 students and coordinated 37 events spanning nanotechnology workshops, outreach, scientific talks, industry visits, and networking.</p></article><article class="extra-project"><h3>Research Techniques & Publications</h3><p>Experience in cell culture, 3D bioprinting, microfluidics, fluorescence microscopy, Live/Dead analysis, FT-IR, XRD, SEM/EDS, DLS, UV–Vis, and electrochemistry. Contributed to peer-reviewed publications in collaborative research teams.</p></article></div>';
+document.getElementById('proyectos').before(newSection);
+const nav=document.querySelector('header nav');const lang=document.createElement('a');lang.href='../';lang.textContent='Español';lang.setAttribute('aria-label','Switch to Spanish version');nav.append(lang);
+document.querySelectorAll('img[alt]').forEach(img=>{img.alt=img.alt.replace('Adriana mirando por un microscopio con bata blanca','Researcher looking through a microscope').replace('Grupo de estudiantes con bata blanca en un laboratorio','Researchers in a laboratory').replace('Adriana sonriendo con bata blanca en un laboratorio','Researcher in a laboratory');});
+document.querySelectorAll('button.copy').forEach(button=>{button.textContent='Copy';button.addEventListener('click',async()=>{const el=document.getElementById(button.dataset.t);if(!el)return;try{await navigator.clipboard.writeText(el.textContent);button.textContent='Copied';setTimeout(()=>button.textContent='Copy',1600)}catch(e){button.textContent='Select text';}})});
+})().catch(error=>{document.getElementById('loading').textContent='Could not load portfolio. Please visit the Spanish site and try again.';console.error(error)});
+</script></body></html>
